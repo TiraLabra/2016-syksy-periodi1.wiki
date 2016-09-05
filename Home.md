@@ -1,7 +1,7 @@
 # Tietorakenteiden harjoitustyö periodi 1, syksy 2016
 ## Ohjaaja
 
-* Noora Imberg (noora.imberg at cs.helsinki.fi)
+* Noora Imberg (imberg at cs.helsinki.fi)
 
 ## Aloitustilaisuus
 Kaikille pakollinen aloitustilaisuus tiistaina 6.9. klo 16-18 luokassa D122. Jos et pääse paikalle, ota yhteyttä ohjaajaan. 
