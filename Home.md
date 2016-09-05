@@ -1,19 +1,19 @@
-# Tietorakenteiden harjoitustyö loppukesä 2016
+# Tietorakenteiden harjoitustyö periodi 1, syksy 2016
 ## Ohjaaja
 
-* Titti Malmivirta (tmalmivi at cs.helsinki.fi)
+* Noora Imberg (noora.imberg at cs.helsinki.fi)
 
 ## Aloitustilaisuus
-Kaikille pakollinen aloitustilaisuus keskiviikkona 27.7. klo 14-16 luokassa B119. Jos paikalle pääseminen on täysin mahdotonta, ota yhteyttä ohjaajaan. 
+Kaikille pakollinen aloitustilaisuus tiistaina 6.9. klo 16-18 luokassa D122. Jos et pääse paikalle, ota yhteyttä ohjaajaan. 
 
 ## IRC
 Kurssin IRC-kanava on **#tiralabra** @IRCnet.
 
 ## Ohjaus
-* Ohjausta keskiviikkoisin klo 13-15, mutta myös muita ohjausaikoja voi sopia tarvittaessa. Keskiviikkona 3.8. ohjaus on luokassa DK110 ja muina keskiviikkoina luokassa B221. 
+* Ohjausajat ilmoitetaan myöhemmin. 
 
 ## Demotilaisuus
-[Demotilaisuus](Demotilaisuus) järjestetään perjantaina 2.9. klo 12-14 luokassa B119. Jos et mitenkään pääse paikalle, ota yhteyttä ohjaajaan etukäteen. 
+[Demotilaisuus](Demotilaisuus) järjestetään myöhemmin sovittavana ajankohtana. Jos et pääse paikalle, ota yhteyttä ohjaajaan etukäteen. 
 
 ## Kurssin suorittaminen
 Kurssin työmäärä on opintopisteiden (4) perusteella n. 107 tuntia. Varaudu siis käyttämään työhön 15-20 tuntia viikossa jokaisella viikolla.
