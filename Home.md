@@ -10,7 +10,7 @@ Kaikille pakollinen aloitustilaisuus tiistaina 6.9. klo 16-18 luokassa D122. Jos
 Kurssin IRC-kanava on **#tiralabra** @IRCnet.
 
 ## Ohjaus
-* Ohjausajat ilmoitetaan myöhemmin. 
+* Merkitse [kyselyyn](http://doodle.com/poll/4kyayz9vuyu8abfe) ajat, jotka sopisivat sinulle. Varsinaiset ohjausajat valitaan eniten ääniä saaneiden joukosta ja ilmoitetaan myöhemmin.
 
 ## Demotilaisuus
 [Demotilaisuus](Demotilaisuus) järjestetään myöhemmin sovittavana ajankohtana. Jos et pääse paikalle, ota yhteyttä ohjaajaan etukäteen. 
