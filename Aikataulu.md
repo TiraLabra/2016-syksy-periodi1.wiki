@@ -18,7 +18,7 @@
 
 # Viikko 3:
 
-* Ensimmäiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen
+* Ensimmäiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen. Katso tiralabtoolista linkki katselmoitavaan repoon.
 * Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
 
 * Palautus 3: maanantai 26.9. klo 10:00
@@ -31,7 +31,7 @@
 * Toiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen
 
 * Palautus 4: maanantai 3.10. klo 10:00
-    * Ensimmäinen vertaisarviointi tehtynä
+    * Ensimmäinen vertaisarviointi tehtynä (Löydät linkin katselmoitavaan repoon tiralabtoolista)
     * Dokumentaatio: Koodi kommentoitua. Aloitettu kirjoittamaan toteutus- ja testausdokumentaatiota.
     * Viikkoraportti numero 4
     * Ohjelma: Ohjelman ydintoiminta valmis. Omia tietorakenteita aloitettu.
