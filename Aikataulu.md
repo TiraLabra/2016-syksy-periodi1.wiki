@@ -40,14 +40,19 @@
  
 # Viikko 5:
 
-* Palautus 5: maanantai 10.10. klo 10:00
+## Hups, laskin viikot väärin ja viikkopalautuksia on liian vähän -> siirretään tämä palautus seuraavalle viikolle
+
+* Jos haluat palautetta myös tällä viikolla, laita viestiä tai tule kysymään ohjausaikoina
+
+
+# Viikko 6:
+
+* Palautus 5: maanantai 17.10. klo 10:00
    * Dokumentaatio: Kirjoitettu koodi kommentoitua. Toteutus- ja testausdokumentaatiota kirjoitettu.
    * Viikkoraportti numero 5
    * Ohjelma: Tietorakenteet ja algoritmit toteutettu itse. 
    * Testaus: Koodin *kattava* yksikkötestaus. Suorituskykytestausta tehty.
    * Toinen vertaisarviointi tehtynä
-
-# Viikko 6:
 
 * Demotilaisuus
 
