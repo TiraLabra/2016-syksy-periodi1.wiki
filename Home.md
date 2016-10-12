@@ -10,12 +10,12 @@ Kaikille pakollinen aloitustilaisuus tiistaina 6.9. klo 16-18 luokassa D122. Jos
 Kurssin IRC-kanava on **#tiralabra** @IRCnet.
 
 ## Ohjaus
-* ti klo 13-> Exactumin toisen kerroksen käytävän keskivaiheilla (B- ja C-käytävän välissä)
-* to klo 16-> sama paikka
+* to klo 16-> Exactumin toisen kerroksen käytävän keskivaiheilla (B- ja C-käytävän välissä)
+
 * Ota yhteyttä jos haluaisit tavata johonkin muuhun aikaan
 
 ## Demotilaisuus
-[Demotilaisuus](Demotilaisuus) järjestetään myöhemmin sovittavana ajankohtana. Jos et pääse paikalle, ota yhteyttä ohjaajaan etukäteen. 
+[Demotilaisuus](Demotilaisuus) ti 18.10. klo 13-> ja klo 16-> salissa B119. Jos ajat eivät sovi, ota yhteyttä niin sovitaan muu aika jolloin voit tulla näyttämään työtäsi.  
 
 ## Kurssin suorittaminen
 Kurssin työmäärä on opintopisteiden (4) perusteella n. 107 tuntia. Varaudu siis käyttämään työhön 15-20 tuntia viikossa jokaisella viikolla.
