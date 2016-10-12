@@ -40,8 +40,6 @@
  
 # Viikko 5:
 
-## Hups, laskin viikot väärin ja viikkopalautuksia on liian vähän -> siirretään tämä palautus seuraavalle viikolle
-
 * Jos haluat palautetta myös tällä viikolla, laita viestiä tai tule kysymään ohjausaikoina
 
 
@@ -54,7 +52,7 @@
    * Testaus: Koodin *kattava* yksikkötestaus. Suorituskykytestausta tehty.
    * Toinen vertaisarviointi tehtynä
 
-* Demotilaisuus
+## Demotilaisuus ti 18.10. klo 13-> ja klo 16-> salissa B119. Jos et pääse paikalle, ota yhteyttä niin sovitaan toinen aika.
 
 # LOPULLINEN PALAUTUS maanantai 31.10. klo 10:00
 * Dokumentaatio: 
