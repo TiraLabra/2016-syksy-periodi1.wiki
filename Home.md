@@ -10,8 +10,6 @@ Kaikille pakollinen aloitustilaisuus tiistaina 6.9. klo 16-18 luokassa D122. Jos
 Kurssin IRC-kanava on **#tiralabra** @IRCnet.
 
 ## Ohjaus
-* to klo 16-> Exactumin toisen kerroksen käytävän keskivaiheilla (B- ja C-käytävän välissä)
-
 * Ota yhteyttä jos haluaisit tavata johonkin muuhun aikaan
 
 ## Demotilaisuus
